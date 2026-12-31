@@ -56,5 +56,5 @@ final class ServerList {
         hasScanned = true
     }
 
-    @concurrent private static func scan() async -> Snapshot { Scanner.scan() }
+    private nonisolated static func scan() async -> Snapshot { Scanner.scan() }
 }

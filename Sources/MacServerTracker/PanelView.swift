@@ -128,7 +128,7 @@ struct PanelView: View {
 
     private var settings: some View {
         Menu {
-            Toggle("Launch at login", isOn: Binding(get: { opensAtLogin }, set: setOpensAtLogin))
+            Toggle("Launch at login", isOn: Binding(get: { opensAtLogin }, set: { setOpensAtLogin($0) }))
             Divider()
             Button("Quit Mac Server Tracker") { NSApp.terminate(nil) }
         } label: {
