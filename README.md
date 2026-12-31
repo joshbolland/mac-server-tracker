@@ -4,7 +4,9 @@ Menu bar app that lists the dev servers running on your Mac, grouped by repo, wi
 
 ## Install
 
-You need Xcode or its Command Line Tools (`xcode-select --install`), with Swift 6. It should run on macOS 14 and up, but it's only been tested on 26.
+Download the latest version from [Releases](https://github.com/joshbolland/mac-server-tracker/releases/latest), unzip it and drag it to Applications. It should run on macOS 14 and up, but it's only been tested on 26.
+
+To build it yourself you need Xcode or its Command Line Tools (`xcode-select --install`), with Swift 6.
 
 ```sh
 git clone https://github.com/joshbolland/mac-server-tracker.git
